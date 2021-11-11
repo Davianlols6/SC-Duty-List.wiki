@@ -14,3 +14,6 @@ v1.2.0
 v1.3.0
 - Phone web app support with overview and personalised options put below
 - Offline mode support https://stackoverflow.com/questions/2786303/offline-mode-app-in-a-html5-browser-possible
+
+v2.0.0
+- Redid the whole back end by setting up APIs etc. to let the sever do most of the data processing while in online mode.
