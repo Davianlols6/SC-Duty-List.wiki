@@ -20,7 +20,7 @@ v2.1.0
 - Added a notice when a person has both morning duty and flag duty. The notice basically tells the person that the flag duty supersedes the morning duty.
 
 v2.2.0
-- [MAJOR] Phone web app support with overview and personalised options put in a below menu bar
+- [MAJOR] Phone web app support with overview and personalised options put in a below menu bar (Menu bar by using sticky position)
 
 v2.3.0
 - Addition of a settings button on the right hand corner on the webpage.
