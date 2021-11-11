@@ -3,7 +3,7 @@ Welcome to the SC-Duty-List wiki!
 **Roadmap**
 
 v1.2.0
-- Automatic dark mode support
+- [MAJOR] Automatic dark mode support
 - Fixed a bug where Flag Duty does not show in personalised view
 - Addition of footer
 - Move down data is accurate as of to the footer
