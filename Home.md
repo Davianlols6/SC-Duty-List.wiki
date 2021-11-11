@@ -17,6 +17,7 @@ v2.0.0
 v2.1.0
 - [MAJOR] Offline mode support https://stackoverflow.com/questions/2786303/offline-mode-app-in-a-html5-browser-possible
 - While in offline mode, all data processing would be done on-device. However, in online mode, all data processing would be done server side.
+- Added a notice when a person has both morning duty and flag duty. The notice basically tells the person that the flag duty supersedes the morning duty.
 
 v2.2.0
 - [MAJOR] Phone web app support with overview and personalised options put in a below menu bar
