@@ -4,11 +4,12 @@ Welcome to the SC-Duty-List wiki!
 
 v1.2.0
 - Automatic dark mode support
-- Addition of Flag Duty in personalised view
+- Fixed a bug where Flag Duty does not show in personalised view
 - Addition of footer
 - Move down data is accurate as of to the footer
 - Move down version to the footer
 - Addition of linking to the version release note
+- Added mention of [bootstrap-dark-5](https://github.com/vinorodrigues/bootstrap-dark-5) v1.1.3 in the readme to help support automatic dark mode.
 
 v1.3.0
 - Phone web app support with overview and personalised options put below
