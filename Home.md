@@ -4,6 +4,7 @@ Welcome to the SC-Duty-List wiki!
 
 v1.2.0
 - Automatic dark mode support
+- Addition of footer
 
 v1.3.0
 - Phone web app support with overview and personalised options put below
