@@ -6,9 +6,10 @@ v1.2.0
 - [MAJOR] Automatic dark mode support
 - Fixed a bug where Flag Duty does not show in personalised view
 - Addition of footer
-- Move down data is accurate as of to the footer
+- Move down "Data is accurate as of" to the footer
 - Move down version to the footer
-- Addition of linking to the version release note
+- Addition of linking to the version release note in the footer
+- Addition of linking to the Github repository in the footer
 - Added mention of [bootstrap-dark-5](https://github.com/vinorodrigues/bootstrap-dark-5) v1.1.3 in the readme to help support automatic dark mode.
 
 v2.0.0
