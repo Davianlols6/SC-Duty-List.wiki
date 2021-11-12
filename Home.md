@@ -4,6 +4,7 @@ Welcome to the SC-Duty-List wiki!
 
 ## v2.0.0
 - Redid the whole back end by setting up APIs etc. to let the sever do most of the data processing.
+- Automatic scrolling down to today's date when in personalised mode. (Works only from Monday to Friday)
 
 ## v2.1.0
 - [MAJOR] Offline mode support https://stackoverflow.com/questions/2786303/offline-mode-app-in-a-html5-browser-possible
