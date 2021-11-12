@@ -20,4 +20,4 @@ Welcome to the SC-Duty-List wiki!
 - You can now access a help page in the settings.
 
 ## v2.4.0
-- Addition of a "What's new modal" and also a guide on how to use the webpage.
+- Addition of a "What's new" modal and also a guide on how to use the webpage.
