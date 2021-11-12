@@ -11,7 +11,7 @@ v2.1.0
 - Added a notice when a person has both morning duty and flag duty. The notice basically tells the person that the flag duty supersedes the morning duty.
 
 v2.2.0
-- [MAJOR] Phone web app support with overview and personalised options put in a below menu bar (Menu bar by using sticky position)
+- [MAJOR] Phone web app support with overview and personalised options put in a below menu bar (Menu bar by using sticky position).
 
 v2.3.0
 - Addition of a settings button on the right hand corner on the webpage.
@@ -19,3 +19,5 @@ v2.3.0
 - You can now select between "Light Mode", "Dark Mode" or "Use Device Settings" in the settings.
 - You can now access a help page in the settings.
 
+v2.4.0
+- Addition of a "What's new modal" and also a guide on how to use the webpage.
