@@ -109,6 +109,14 @@ Type: List<br>
 Required: Yes
 
 ### Underlings ("blocks")
+
+**personalisedBlockText**<br>
+`{"type": "personalisedBlockText", "text": String}`
+
+_"text"_<br>
+Type: String<br>
+Required: Yes
+
 **personalisedBlockTitle**<br>
 `{"type": "personalisedBlockTitle", "text": String}`
 
