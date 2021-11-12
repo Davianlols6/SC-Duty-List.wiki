@@ -2,13 +2,6 @@ Welcome to the SC-Duty-List wiki!
 
 **Roadmap**
 
-## v2.0.0
-- [MAJOR] Redid the whole back end by setting up APIs etc. to let the sever do most of the data processing. Essentially, the website will run faster on slower devices.
-- [MAJOR] Partial Progressive Web App support. Essentially, you can use the website like an mobile app by:
-  - iOS: In Safari, go to the website -> click the share button -> click on "Add to Home Screen" -> Wait for a few seconds before pressing the "Add" button.
-  - Android: In Chrome, go to the website -> click the three dots button -> click on "Add to Home Screen" -> Wait for a few seconds before pressing the "Add" button.
-- [Minor] Automatic scrolling down to today's date when in personalised mode. (Works only from Monday to Friday)
-
 ## v2.1.0
 - Set up a backend function which will allow for different duty list data for different dates to be used.
 
