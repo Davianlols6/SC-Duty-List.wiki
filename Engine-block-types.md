@@ -28,10 +28,14 @@ Type: String<br>
 Required: Yes
 
 ## recessBlock (Overview)
-`{"type": "recessBlock", "blocks": List}`
+`{"type": "recessBlock", "active": Boolean, "blocks": List}`
 
 _"blocks"_<br>
 Type: List<br>
+Required: Yes
+
+_"active"_<br>
+Type: Boolean<br>
 Required: Yes
 
 ### Underlings
