@@ -38,7 +38,7 @@ _"active"_<br>
 Type: Boolean<br>
 Required: Yes
 
-### Underlings
+### Underlings ("blocks")
 
 **recessTitle**<br>
 `{"type": "recessTitle", "colour": Void, "text": String}`
@@ -69,7 +69,7 @@ _"blocks"_<br>
 Type: List<br>
 Required: Yes
 
-### Underlings
+### Underlings ("blocks")
 
 **flagRaisingDuty**<br>
 `{"type": "flagRaisingDuty", "singaporeFlag": String, "schoolFlag": String}`
