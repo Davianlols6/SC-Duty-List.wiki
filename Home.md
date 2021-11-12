@@ -13,6 +13,7 @@ Welcome to the SC-Duty-List wiki!
 
 ## v2.2.0
 - [MAJOR] Phone web app support with overview and personalised options put in a below menu bar (Menu bar by using sticky position).
+- Added sticky title "SC Duty List" to the top of the web page.
 
 ## v2.3.0
 - Addition of a settings button on the right hand corner on the webpage.
