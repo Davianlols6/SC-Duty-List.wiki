@@ -2,7 +2,7 @@ Welcome to the SC-Duty-List wiki!
 
 **Roadmap**
 
-v2.0.0
+## v2.0.0
 - Redid the whole back end by setting up APIs etc. to let the sever do most of the data processing.
 
 v2.1.0
