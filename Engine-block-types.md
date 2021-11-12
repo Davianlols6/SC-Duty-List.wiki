@@ -97,3 +97,46 @@ _"text"_<br>
 Type: String<br>
 Required: Yes
 
+## personalisedBlock (Personalised)
+`{"type": "personalisedBlock", "today": Boolean, "blocks": List}`
+
+_"today"_<br>
+Type: Boolean<br>
+Required: Yes
+
+_"blocks"_<br>
+Type: List<br>
+Required: Yes
+
+### Underlings ("blocks")
+**personalisedBlockTitle**<br>
+`{"type": "personalisedBlockTitle", "text": String}`
+
+_"text"_<br>
+Type: String<br>
+Required: Yes
+
+**personalisedFlagDuty**<br>
+`{"type": "personalisedFlagDuty", "text": String},`
+
+_"text"_<br>
+Type: String<br>
+Required: Yes
+
+**personalisedMorningDuty**<br>
+`{"type": "personalisedMorningDuty", "text": String}`
+
+_"text"_<br>
+Type: String<br>
+Required: Yes
+
+**personalisedRecessDuty**<br>
+`{"type": "personalisedRecessDuty", "title": String, "text": String}`
+
+_"title"_<br>
+Type: String<br>
+Required: Yes
+
+_"text"_<br>
+Type: String<br>
+Required: Yes
