@@ -131,10 +131,14 @@ Type: String<br>
 Required: Yes
 
 **personalisedRecessDuty**<br>
-`{"type": "personalisedRecessDuty", "title": String, "text": String}`
+`{"type": "personalisedRecessDuty", "colour": String, title": String, "text": String}`
 
 _"title"_<br>
 Type: String<br>
+Required: Yes
+
+_"colour"_<br>
+Type: Bootstrap bg colours<br>
 Required: Yes
 
 _"text"_<br>
