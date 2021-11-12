@@ -19,5 +19,5 @@ Welcome to the SC-Duty-List wiki!
 - You can now select between "Light Mode", "Dark Mode" or "Use Device Settings" in the settings.
 - You can now access a help page in the settings.
 
-v2.4.0
+## v2.4.0
 - Addition of a "What's new modal" and also a guide on how to use the webpage.
