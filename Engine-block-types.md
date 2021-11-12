@@ -19,6 +19,10 @@ _"data"["dateText"]_ (Overview) <br>
 Type: String<br>
 Required: Yes
 
+_"data"["dateText"]_ (Personalised) <br>
+Type: String<br>
+Details: Name of the person<br>
+Required: Yes
 
 ## heading (Universal)
 `{"type": "heading", "text": String}`
