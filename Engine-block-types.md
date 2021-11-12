@@ -1,3 +1,25 @@
+# Boiler Template
+`{
+    "type": String,
+    "data": {
+        "dateText": ,
+        "blocks": [
+        ]
+    }
+}`
+
+_"type"_<br>
+Type: String<br>
+Options:<br>
+`overview`<br>
+`personalised`<br>
+Required: Yes
+
+_"data"["dateText"]_ (Overview) <br>
+Type: String<br>
+Required: Yes
+
+
 ## heading (Universal)
 `{"type": "heading", "text": String}`
 
@@ -17,22 +39,22 @@ Required: Yes
 **recessTitle**<br>
 `{"type": "recessTitle", "colour": Void, "text": String}`
 
-_colour_<br>
+_"colour"_<br>
 Type: Bootstrap 5 badge background colour<br>
 Required: Yes
 
-_text_<br>
+_"text"_<br>
 Type: String<br>
 Required: Yes
 
 **dutySpots**<br>
 `{"type": "dutySpots", "title": String, "text": String}`
 
-_title_<br>
+_"title"_<br>
 Type: String<br>
 Required: Yes
 
-_text_<br>
+_"text"_<br>
 Type: String<br>
 Required: Yes
 
@@ -48,22 +70,22 @@ Required: Yes
 **flagRaisingDuty**<br>
 `{"type": "flagRaisingDuty", "singaporeFlag": String, "schoolFlag": String}`
 
-_singaporeFlag_<br>
+_"singaporeFlag"_<br>
 Type: String<br>
 Required: Yes
 
-_schoolFlag_<br>
+_"schoolFlag"_<br>
 Type: String<br>
 Required: Yes
 
 **dutySpots**<br>
 `{"type": "dutySpots", "title": String, "text": String}`
 
-_title_<br>
+_"title"_<br>
 Type: String<br>
 Required: Yes
 
-_text_<br>
+_"text"_<br>
 Type: String<br>
 Required: Yes
 
