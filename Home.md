@@ -11,7 +11,8 @@ Welcome to the SC-Duty-List wiki!
 - Added a notice when a person has both morning duty and flag duty. The notice basically tells the person that the flag duty supersedes the morning duty.
 
 ## v2.3.0
-- [MAJOR] Phone web app support with overview and personalised options put in a below menu bar (Menu bar by using sticky position).
+- [MAJOR] Progressive Web App support with overview and personalised options put in a below menu bar (Menu bar by using sticky position).
+- Added UUID to enable analytical tracking.
 - Added sticky title "SC Duty List" to the top of the web page.
 
 ## v2.4.0
