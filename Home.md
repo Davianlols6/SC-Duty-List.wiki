@@ -19,6 +19,7 @@ Welcome to the SC-Duty-List wiki!
 - Addition of a settings button on the menu bar on the web app.
 - You can now select between "Light Mode", "Dark Mode" or "Use Device Settings" in the settings.
 - You can now access a help page in the settings.
+- Addition of force update in settings to get the latest update by checking if device is online, then check for update. (Latest update must show)
 
 ## v2.5.0
 - Addition of a "What's new" modal and also a guide on how to use the webpage.
