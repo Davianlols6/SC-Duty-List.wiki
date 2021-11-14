@@ -5,12 +5,13 @@ Welcome to the SC-Duty-List wiki!
 ## v2.2.0
 - [MAJOR] Full Progressive Web App support with a new bottom menu bar. https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Add_to_home_screen
 - Addition of a notice to let people know how to install the app.
-- Addition of a settings button on the right hand corner on the webpage and in the menu bar on the app.
+- Addition of a settings button in the app.
 - Added "About" in the settings. More settings to come soon.
 - Added UUID to enable analytical tracking. 
 - Added title "SC Duty List" to the top of the web page.
 
 ## v2.3.0
+- Addition of a settings button on the right hand corner on the webpage and
 - You can now select between "Light Mode", "Dark Mode" or "Use Device Settings" in the settings.
 - You can now access a help page in the settings.
 - Addition of force update check (Must show text if it is already the Latest update)
