@@ -6,7 +6,7 @@ Welcome to the SC-Duty-List wiki!
 - [MAJOR] Full Progressive Web App support with a new bottom menu bar. https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Add_to_home_screen
 - Addition of a notice to let people know how to install the app.
 - Addition of a settings button on the right hand corner on the webpage and in the menu bar on the app.
-- Added "About" in the settings. More to come soon.
+- Added "About" in the settings. More settings to come soon.
 - Added UUID to enable analytical tracking. 
 - Added sticky title "SC Duty List" to the top of the web page.
 - Changed the offline mode notice to mention how to manually check for update when connected to wifi
