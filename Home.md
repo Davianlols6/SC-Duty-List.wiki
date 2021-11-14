@@ -3,7 +3,7 @@ Welcome to the SC-Duty-List wiki!
 **Roadmap**
 
 ## v2.2.0
-- [MAJOR] Full Progressive Web App support with a new bottom menu bar. https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Add_to_home_screen
+- [MAJOR] Full Progressive Web App support. https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Add_to_home_screen
 - Addition of a notice to let people know how to install the app.
 - Addition of a settings button in the app.
 - Added "About" in the settings. More settings to come soon.
