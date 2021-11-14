@@ -9,12 +9,12 @@ Welcome to the SC-Duty-List wiki!
 - Added "About" in the settings. More settings to come soon.
 - Added UUID to enable analytical tracking. 
 - Added title "SC Duty List" to the top of the web page.
-- Changed the offline mode notice to mention how to manually check for update when connected to wifi
 
 ## v2.3.0
 - You can now select between "Light Mode", "Dark Mode" or "Use Device Settings" in the settings.
 - You can now access a help page in the settings.
 - Addition of force update check (Must show text if it is already the Latest update)
+- Changed the offline mode notice to mention how to manually check for update when connected to wifi
 
 ## v2.4.0
 - Addition of a "What's new" modal and also a guide on how to use the webpage.
