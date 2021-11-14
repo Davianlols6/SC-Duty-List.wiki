@@ -8,7 +8,7 @@ Welcome to the SC-Duty-List wiki!
 - Addition of a settings button on the right hand corner on the webpage and in the menu bar on the app.
 - Added "About" in the settings. More settings to come soon.
 - Added UUID to enable analytical tracking. 
-- Added sticky title "SC Duty List" to the top of the web page.
+- Added title "SC Duty List" to the top of the web page.
 - Changed the offline mode notice to mention how to manually check for update when connected to wifi
 
 ## v2.3.0
