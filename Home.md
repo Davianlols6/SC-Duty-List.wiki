@@ -6,6 +6,7 @@ Welcome to the SC-Duty-List wiki!
 - Addition of a settings button on the right hand corner on the webpage and
 - You can now select between "Light Mode", "Dark Mode" or "Use Device Settings" in the settings.
 - You can now access a help page in the settings.
+- Acknowledgement table in help page
 - Addition of force update check (Must show text if it is already the Latest update)
 - Changed the offline mode notice to mention how to manually check for update when connected to wifi
 
