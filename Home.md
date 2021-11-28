@@ -3,7 +3,7 @@ Welcome to the SC-Duty-List wiki!
 **Roadmap**
 
 ## v2.3.0
-- Addition of a settings button on the right hand corner on the webpage and
+- Addition of a settings button on the right hand corner on the webpage
 - You can now select between "Light Mode", "Dark Mode" or "Use Device Settings" in the settings.
 - You can now access a help page in the settings.
 - Acknowledgement included in settings
